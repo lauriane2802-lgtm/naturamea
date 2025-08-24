@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Naturâmea — Naturopathie animale & Hirudothérapie</title>
+  <meta name="description" content="Soins naturels pour animaux et humains — Jura et environs">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <div class="logo">
+      <img src="logo.svg" alt="" width="40" height="40" />
+      <div>
+        <div class="logo-title">Naturâmea</div>
+        <div class="logo-sub">Naturopathie animale & Hirudothérapie</div>
+      </div>
+    </div>
+    <nav aria-label="Navigation principale">
+      <ul>
+        <li><a href="index.html" style="text-decoration:underline;">Accueil</a></li>
+        <li><a href="naturopathie.html">Naturopathie animale</a></li>
+        <li><a href="hirudotherapie.html">Hirudothérapie</a></li>
+        <li><a href="tarifs.html">Tarifs</a></li>
+        <li><a href="a-propos.html">À propos</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="pill">🌿 Soins naturels • Jura & environs</span>
+      <h1>Naturopathie animale &<br> Hirudothérapie (humains et animaux)</h1>
+      <p class="lead">Approche holistique et bienveillante pour accompagner vos animaux — et vous — vers plus d'équilibre, de vitalité et de sérénité.</p>
+      <div class="cards">
+        <div class="card">
+          <h3>🐾 Naturopathie animale</h3>
+          <p>Phytothérapie, gemmothérapie, produits de la ruche, Fleurs de Bach, soins énergétiques, communication animale.</p>
+          <a class="btn" href="naturopathie.html">Découvrir</a>
+          <div class="mini">Chiens, chats, chevaux (formation en cours pour bovins)</div>
+        </div>
+        <div class="card">
+          <h3>🩹 Hirudothérapie</h3>
+          <p>Sangsues médicinales pour stimuler la circulation, apaiser l'inflammation et soutenir la régénération.</p>
+          <a class="btn" href="hirudotherapie.html">En savoir plus</a>
+          <div class="mini">Pour animaux <strong>et</strong> humains</div>
+        </div>
+      </div>
+    </div>
+    <div>
+      <figure class="hero-photo" aria-label="Photo d'illustration nature et animaux">
+        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1600&auto=format&fit=crop" alt="Cheval au pré sous une lumière douce">
+        <figcaption>Photo : Unsplash</figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <div class="card">
+      <h2>Deux univers, une même philosophie ✨</h2>
+      <p>Chez Naturâmea, l'accent est mis sur l'écoute, la douceur et l'équilibre (physique, émotionnel et énergétique). Chaque accompagnement est personnalisé.</p>
+      <div class="gallery" aria-label="Galerie d'aperçu">
+        <img src="https://images.unsplash.com/photo-1518020382113-a7e8fc38eac9?q=80&w=1200&auto=format&fit=crop" alt="Chien serein regardant au loin">
+        <img src="https://images.unsplash.com/photo-1494475673543-6a6a27143b22?q=80&w=1200&auto=format&fit=crop" alt="Chat paisible au soleil">
+        <img src="https://images.unsplash.com/photo-1503264116251-35a269479413?q=80&w=1200&auto=format&fit=crop" alt="Feuilles vertes en gros plan">
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer>
+  <div class="wrap" style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+    <div>© <span id="y"></span> Naturâmea — Lauriane Bögli</div>
+    <div style="font-size:13px">IDE (à compléter) • Mentions légales & RGPD (à compléter)</div>
+  </div>
+</footer>
+<script>document.getElementById('y').textContent=new Date().getFullYear()</script>
+</body>
+</html>

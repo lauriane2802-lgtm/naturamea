@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Naturâmea — À propos</title>
+  <meta name="description" content="Présentation, zones d’intervention, horaires">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <div class="logo">
+      <img src="logo.svg" alt="" width="40" height="40" />
+      <div>
+        <div class="logo-title">Naturâmea</div>
+        <div class="logo-sub">Naturopathie animale & Hirudothérapie</div>
+      </div>
+    </div>
+    <nav aria-label="Navigation principale">
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="naturopathie.html">Naturopathie animale</a></li>
+        <li><a href="hirudotherapie.html">Hirudothérapie</a></li>
+        <li><a href="tarifs.html">Tarifs</a></li>
+        <li><a href="a-propos.html" style="text-decoration:underline;">À propos</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section class="wrap about">
+  <div class="item">
+    <h1 class="section-title">À propos</h1>
+    <p>Je suis <strong>Lauriane Bögli</strong>, praticienne en naturopathie animale (certifiée ESNA). Mon approche est globale : physique, émotionnelle et énergétique, avec des conseils personnalisés pour chaque duo animal‑humain.</p>
+    <p><em>Important :</em> L’hirudothérapie et la naturopathie s’inscrivent en complémentarité et ne remplacent pas un diagnostic ou un traitement vétérinaire/médical.</p>
+  </div>
+  <div class="item">
+    <h3 style="margin-top:0">Zones d’intervention</h3>
+    <p>Jura et alentours : Val Terbi, Vallée de Delémont, Ajoie, Franches‑Montagnes, Jura Bernois.</p>
+    <h3>Horaires</h3>
+    <p>Mardi et mercredi : 8h–17h • Samedi : 8h30–12h (autres créneaux sur demande).</p>
+  </div>
+</section>
+
+</main>
+<footer>
+  <div class="wrap" style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+    <div>© <span id="y"></span> Naturâmea — Lauriane Bögli</div>
+    <div style="font-size:13px">IDE (à compléter) • Mentions légales & RGPD (à compléter)</div>
+  </div>
+</footer>
+<script>document.getElementById('y').textContent=new Date().getFullYear()</script>
+</body>
+</html>

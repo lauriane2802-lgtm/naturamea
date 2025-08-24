@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Naturâmea — Hirudothérapie (humains & animaux)</title>
+  <meta name="description" content="Sangsues médicinales pour relancer la circulation et apaiser l’inflammation — accompagnement pour humains et animaux">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <div class="logo">
+      <img src="logo.svg" alt="" width="40" height="40" />
+      <div>
+        <div class="logo-title">Naturâmea</div>
+        <div class="logo-sub">Naturopathie animale & Hirudothérapie</div>
+      </div>
+    </div>
+    <nav aria-label="Navigation principale">
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="naturopathie.html">Naturopathie animale</a></li>
+        <li><a href="hirudotherapie.html" style="text-decoration:underline;">Hirudothérapie</a></li>
+        <li><a href="tarifs.html">Tarifs</a></li>
+        <li><a href="a-propos.html">À propos</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section class="wrap">
+  <figure class="hero-photo">
+    <img src="https://images.unsplash.com/photo-1525362081669-2b476bb628fe?q=80&w=1600&auto=format&fit=crop" alt="Feuillage vert, symbolique de régénération">
+    <figcaption>Photo : Unsplash</figcaption>
+  </figure>
+  <h1 class="section-title">Hirudothérapie</h1>
+  <p class="lead">Sangsues médicinales : une thérapie ancestrale pour relancer la circulation, réduire l’inflammation et favoriser la régénération tissulaire (animaux et humains).</p>
+  <div class="faq" style="margin-top:14px">
+    <details open><summary>Indications possibles</summary><p>Douleurs articulaires, certaines tendinites, stases circulatoires, œdèmes, zones inflammées. Chez l’animal : boiteries, fourbure, etc. (évaluation au cas par cas).</p></details>
+    <details><summary>Contre‑indications</summary><p>Immunosuppression, troubles de la coagulation, anémie, fièvre aiguë, grossesse, cancer — un entretien préalable est nécessaire.</p></details>
+    <details><summary>Déroulé d’une séance</summary><p>Bilan, explications, pose des sangsues sur zones ciblées, suivi et recommandations d’hygiène.</p></details>
+  </div>
+  <div class="gallery" aria-label="Galerie hirudothérapie">
+    <img src="https://images.unsplash.com/photo-1505575972945-270b3a1ba7c2?q=80&w=1200&auto=format&fit=crop" alt="Rivière en sous-bois, apaisement">
+    <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?q=80&w=1200&auto=format&fit=crop" alt="Forêt verdoyante, symbolique de circulation">
+    <img src="https://images.unsplash.com/photo-1499988921418-b7df40ff03f9?q=80&w=1200&auto=format&fit=crop" alt="Rosée sur feuille">
+  </div>
+  <div class="wrap" style="padding-top:0">
+    <div class="cards">
+      <div class="card"><h3>Pour les animaux</h3><p>Adaptation des protocoles à l’espèce et à la sensibilité de l’animal, dans la plus grande douceur.</p><a class="btn" href="contact.html">Demander un avis</a></div>
+      <div class="card"><h3>Pour les humains</h3><p>Accompagnement complémentaire, non substitutif à un suivi médical. Toujours sur rendez‑vous et après échange détaillé.</p><a class="btn" href="contact.html">Prendre rendez‑vous</a></div>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer>
+  <div class="wrap" style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+    <div>© <span id="y"></span> Naturâmea — Lauriane Bögli</div>
+    <div style="font-size:13px">IDE (à compléter) • Mentions légales & RGPD (à compléter)</div>
+  </div>
+</footer>
+<script>document.getElementById('y').textContent=new Date().getFullYear()</script>
+</body>
+</html>

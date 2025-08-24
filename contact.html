@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Naturâmea — Contact</title>
+  <meta name="description" content="Formulaire de contact (Netlify Forms) et coordonnées">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <div class="logo">
+      <img src="logo.svg" alt="" width="40" height="40" />
+      <div>
+        <div class="logo-title">Naturâmea</div>
+        <div class="logo-sub">Naturopathie animale & Hirudothérapie</div>
+      </div>
+    </div>
+    <nav aria-label="Navigation principale">
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="naturopathie.html">Naturopathie animale</a></li>
+        <li><a href="hirudotherapie.html">Hirudothérapie</a></li>
+        <li><a href="tarifs.html">Tarifs</a></li>
+        <li><a href="a-propos.html">À propos</a></li>
+        <li><a href="contact.html" style="text-decoration:underline;">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section class="wrap contact">
+  <div class="item">
+    <h1 class="section-title">Contact</h1>
+    <p>Une question, un besoin, une prise de rendez‑vous ? Écrivez‑moi, je vous réponds rapidement.</p>
+    <p><strong>Email :</strong> <a href="mailto:contact@naturamea.ch">contact@naturamea.ch</a> (à confirmer)<br>
+       <strong>Réseaux :</strong> à définir</p>
+    <p class="mini">Le formulaire ci-contre est pris en charge par Netlify Forms (pas de serveur à configurer).</p>
+  </div>
+  <form name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/thanks.html">
+    <input type="hidden" name="form-name" value="contact">
+    <p style="display:none">
+      <label>Ne pas remplir : <input name="bot-field"></label>
+    </p>
+    <label for="nom">Nom</label>
+    <input id="nom" name="nom" required>
+    <label for="email">Adresse e‑mail</label>
+    <input id="email" name="email" type="email" required>
+    <label for="message">Message</label>
+    <textarea id="message" name="message" rows="6" required></textarea>
+    <div style="display:flex;gap:10px;align-items:center;margin-top:12px">
+      <button class="btn" type="submit">Envoyer</button>
+      <span class="mini">* Anti‑spam intégré (honeypot)</span>
+    </div>
+  </form>
+</section>
+
+</main>
+<footer>
+  <div class="wrap" style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+    <div>© <span id="y"></span> Naturâmea — Lauriane Bögli</div>
+    <div style="font-size:13px">IDE (à compléter) • Mentions légales & RGPD (à compléter)</div>
+  </div>
+</footer>
+<script>document.getElementById('y').textContent=new Date().getFullYear()</script>
+</body>
+</html>

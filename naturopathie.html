@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Naturâmea — Naturopathie animale</title>
+  <meta name="description" content="Phytothérapie, gemmothérapie, Fleurs de Bach, soins énergétiques, communication animale">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <div class="logo">
+      <img src="logo.svg" alt="" width="40" height="40" />
+      <div>
+        <div class="logo-title">Naturâmea</div>
+        <div class="logo-sub">Naturopathie animale & Hirudothérapie</div>
+      </div>
+    </div>
+    <nav aria-label="Navigation principale">
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="naturopathie.html" style="text-decoration:underline;">Naturopathie animale</a></li>
+        <li><a href="hirudotherapie.html">Hirudothérapie</a></li>
+        <li><a href="tarifs.html">Tarifs</a></li>
+        <li><a href="a-propos.html">À propos</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section class="wrap">
+  <figure class="hero-photo">
+    <img src="https://images.unsplash.com/photo-1517849845537-4d257902454a?q=80&w=1600&auto=format&fit=crop" alt="Chien tenu dans les bras, ambiance chaleureuse">
+    <figcaption>Photo : Unsplash</figcaption>
+  </figure>
+  <h1 class="section-title">Naturopathie animale</h1>
+  <p class="lead">Accompagnement naturel et global des animaux : prévention, soutien des déséquilibres, bien‑être émotionnel.</p>
+  <div class="grid-3">
+    <div class="item"><h4>Phytothérapie</h4><p>Plantes médicinales pour soutenir les mécanismes d’auto‑guérison.</p></div>
+    <div class="item"><h4>Gemmothérapie</h4><p>Extraits de bourgeons aux propriétés régénératrices.</p></div>
+    <div class="item"><h4>Produits de la ruche</h4><p>Miel, propolis et autres trésors selon les besoins.</p></div>
+    <div class="item"><h4>Fleurs de Bach</h4><p>Équilibrage émotionnel en douceur.</p></div>
+    <div class="item"><h4>Soins énergétiques</h4><p>Massages bien‑être, rééquilibrage des chakras, soins des corps énergétiques, réflexologie.</p></div>
+    <div class="item"><h4>Communication animale</h4><p>Écoute du vécu et des besoins de l’animal pour ajuster l’accompagnement.</p></div>
+  </div>
+  <div class="gallery" aria-label="Galerie naturopathie">
+    <img src="https://images.unsplash.com/photo-1558944351-c47a5e3e62ca?q=80&w=1200&auto=format&fit=crop" alt="Herbes médicinales séchées">
+    <img src="https://images.unsplash.com/photo-1487700160041-babef9c3cb55?q=80&w=1200&auto=format&fit=crop" alt="Bourgeons et flacons de gemmothérapie">
+    <img src="https://images.unsplash.com/photo-1532634781-6e5374ef2430?q=80&w=1200&auto=format&fit=crop" alt="Miel et propolis">
+  </div>
+</section>
+
+</main>
+<footer>
+  <div class="wrap" style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+    <div>© <span id="y"></span> Naturâmea — Lauriane Bögli</div>
+    <div style="font-size:13px">IDE (à compléter) • Mentions légales & RGPD (à compléter)</div>
+  </div>
+</footer>
+<script>document.getElementById('y').textContent=new Date().getFullYear()</script>
+</body>
+</html>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Naturâmea — Tarifs</title>
+  <meta name="description" content="Tarifs des consultations, hirudothérapie et frais de déplacement">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <div class="logo">
+      <img src="logo.svg" alt="" width="40" height="40" />
+      <div>
+        <div class="logo-title">Naturâmea</div>
+        <div class="logo-sub">Naturopathie animale & Hirudothérapie</div>
+      </div>
+    </div>
+    <nav aria-label="Navigation principale">
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="naturopathie.html">Naturopathie animale</a></li>
+        <li><a href="hirudotherapie.html">Hirudothérapie</a></li>
+        <li><a href="tarifs.html" style="text-decoration:underline;">Tarifs</a></li>
+        <li><a href="a-propos.html">À propos</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section class="wrap">
+  <h1 class="section-title">Tarifs</h1>
+  <div class="item">
+    <table class="table" aria-describedby="tarifs">
+      <thead><tr><th>Service</th><th>Prix</th></tr></thead>
+      <tbody>
+        <tr><td>Consultation / Soins énergétiques / Communication animale</td><td>50 CHF</td></tr>
+        <tr><td>Hirudothérapie — petits animaux (chiens, chats)</td><td>50 CHF</td></tr>
+        <tr><td>Hirudothérapie — grands animaux (chevaux, bovins)</td><td>100 CHF</td></tr>
+        <tr><td>Frais par sangsue</td><td>20 CHF</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="item" style="margin-top:12px">
+    <h4 style="margin:0 0 8px">Frais de déplacement</h4>
+    <table class="table">
+      <tbody>
+        <tr><td>Val Terbi</td><td>5 CHF</td></tr>
+        <tr><td>Vallée de Delémont</td><td>10 CHF</td></tr>
+        <tr><td>Ajoie et Franches‑Montagnes</td><td>20 CHF</td></tr>
+        <tr><td>Jura Bernois</td><td>15 CHF</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+</main>
+<footer>
+  <div class="wrap" style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+    <div>© <span id="y"></span> Naturâmea — Lauriane Bögli</div>
+    <div style="font-size:13px">IDE (à compléter) • Mentions légales & RGPD (à compléter)</div>
+  </div>
+</footer>
+<script>document.getElementById('y').textContent=new Date().getFullYear()</script>
+</body>
+</html>

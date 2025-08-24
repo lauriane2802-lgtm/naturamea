@@ -1,0 +1,73 @@
+
+:root{
+  --bg:#f7fbf8; --card:#ffffff; --text:#1b1f1d; --muted:#5a6b61; --brand:#1f8a6a; --brand-2:#6bb38e; --accent:#2b6e54;
+  --shadow:0 10px 30px rgba(0,0,0,.08);
+  --radius:18px;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial,sans-serif;color:var(--text);background:var(--bg);}
+a{color:var(--brand);text-decoration:none}
+img{max-width:100%;display:block}
+header{position:sticky;top:0;background:rgba(247,251,248,.8);backdrop-filter:saturate(180%) blur(12px);z-index:50;border-bottom:1px solid #e6efe9}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+.nav{display:flex;align-items:center;justify-content:space-between;height:72px}
+.logo{display:flex;align-items:center;gap:12px}
+.logo svg, .logo img{width:40px;height:40px}
+.logo-title{font-weight:800;letter-spacing:.2px}
+.logo-sub{font-size:12px;color:var(--muted);margin-top:-6px}
+nav ul{display:flex;gap:20px;list-style:none;margin:0;padding:0}
+nav a{font-weight:600;color:#2b3a34}
+.btn{display:inline-block;background:var(--brand);color:#fff;padding:12px 18px;border-radius:12px;font-weight:700;box-shadow:var(--shadow)}
+.btn:hover{background:var(--accent)}
+
+.hero{padding:70px 0 30px}
+.hero-grid{display:grid;grid-template-columns:1.3fr .7fr;gap:28px;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:8px;border:1px solid #dfe9e3;border-radius:999px;padding:8px 12px;background:#fff;box-shadow:var(--shadow);font-size:13px;color:var(--muted)}
+h1{font-size:42px;line-height:1.1;margin:14px 0}
+p.lead{font-size:18px;color:#36453f}
+
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:22px}
+.card{background:var(--card);border-radius:var(--radius);padding:22px;box-shadow:var(--shadow);border:1px solid #e8f0eb}
+.card h3{margin:0 0 8px}
+.card p{margin:0 0 14px;color:#44554d}
+.card .mini{font-size:12px;color:var(--muted)}
+
+section{padding:60px 0}
+.section-title{font-size:30px;margin:0 0 18px}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.item{background:#fff;border:1px solid #e8f0eb;border-radius:var(--radius);padding:18px;box-shadow:var(--shadow)}
+.item h4{margin:0 0 8px}
+
+.table{width:100%;border-collapse:separate;border-spacing:0 10px}
+.table th{text-align:left;color:#5d6e66;font-weight:700;font-size:14px;padding:0 14px}
+.table td{background:#fff;border:1px solid #e7efe9;padding:12px 14px}
+.table tr td:first-child{border-radius:12px 0 0 12px}
+.table tr td:last-child{border-radius:0 12px 12px 0;text-align:right;font-weight:700}
+
+.faq details{background:#fff;border:1px solid #e8f0eb;border-radius:14px;padding:14px 16px;box-shadow:var(--shadow)}
+.faq details+details{margin-top:12px}
+.faq summary{cursor:pointer;font-weight:700}
+
+.about{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+form{background:#fff;border:1px solid #e8f0eb;border-radius:var(--radius);padding:18px;box-shadow:var(--shadow)}
+label{display:block;font-size:13px;color:#51625a;margin:10px 0 6px}
+input,textarea{width:100%;padding:12px 14px;border:1px solid #dfe9e3;border-radius:12px;font:inherit}
+
+footer{padding:26px 0;border-top:1px solid #e6efe9;color:#5a6b61}
+
+.hero-photo{position:relative;border-radius:18px;overflow:hidden;box-shadow:var(--shadow);margin:26px 0}
+.hero-photo img{width:100%;height:300px;object-fit:cover;display:block}
+.hero-photo figcaption{position:absolute;left:12px;bottom:12px;background:rgba(0,0,0,.45);color:#fff;padding:6px 10px;border-radius:10px;font-size:12px}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}
+.gallery img{width:100%;height:160px;object-fit:cover;border-radius:14px;box-shadow:var(--shadow)}
+
+@media(max-width:920px){
+  .hero-grid{grid-template-columns:1fr}
+  .cards{grid-template-columns:1fr}
+  .grid-3{grid-template-columns:1fr}
+  .about,.contact{grid-template-columns:1fr}
+  nav ul{display:none}
+  .gallery{grid-template-columns:1fr 1fr}
+  .hero-photo img{height:220px}
+}
